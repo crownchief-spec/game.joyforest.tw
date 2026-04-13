@@ -74,14 +74,33 @@
             <select id="radiusSelect"></select>
           </div>
           <p id="locationMessage" style="margin-top: 10px">尚未啟用定位。</p>
+          <div class="image-frame" style="margin-top: 14px">
+            <img src="/assets/img/card-gps.svg" alt="GPS 任務手繪風插圖" class="illustration-inline" />
+          </div>
         </section>
 
         <section class="panel">
-          <h2>任務探索概覽</h2>
-          <div class="map-shell" style="margin-top: 12px">
-            <p>你的位置：<span id="currentCoords">未取得</span></p>
-            <p class="muted" style="margin-top: 8px">任務點距離會依定位即時更新。</p>
-            <div id="nearbySummary" style="margin-top: 10px"></div>
+          <h2>任務探索概覽（Google Maps）</h2>
+          <div class="map-stack" style="margin-top: 12px">
+            <div class="map-shell">
+              <p>你的位置：<span id="currentCoords">未取得</span></p>
+              <p class="muted" style="margin-top: 8px">任務點距離會依定位即時更新。</p>
+              <div id="nearbySummary" style="margin-top: 10px"></div>
+            </div>
+            <iframe
+              class="map-embed"
+              title="羅東運動公園 Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=24.6784,121.7701&z=16&output=embed"
+            ></iframe>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/dir/?api=1&destination=24.6784,121.7701"
+              target="_blank"
+              rel="noreferrer"
+              >開啟 Google Maps 導航</a
+            >
           </div>
           <div class="banner" style="margin-top: 14px">
             <strong>拍照任務說明：</strong>

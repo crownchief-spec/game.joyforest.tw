@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>森林回聲：聲景拍照探索 | 森林任務遊戲</title>
+    <meta
+      name="description"
+      content="線上聲景任務結合線下觀察與拍照，完成五個自然觀察挑戰，解鎖聲景觀察員徽章。"
+    />
+    <meta property="og:title" content="森林回聲：聲景拍照探索" />
+    <meta property="og:description" content="到現場聆聽自然聲景並完成拍照任務。" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark"></span>
+          <span>森林任務遊戲</span>
+        </a>
+        <nav class="site-nav">
+          <a href="/">首頁</a>
+          <a href="/games/luodong-gps.html">核心任務</a>
+          <a href="/badges.html">成就徽章</a>
+          <a href="/how-to-play.html">玩法說明</a>
+          <a href="/privacy.html">隱私權限</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <section class="hero">
+          <span class="eyebrow">遊戲二</span>
+          <h1 style="margin-top: 8px">森林回聲：聲景拍照探索</h1>
+          <p style="margin-top: 10px">
+            到現場聆聽聲音並觀察自然細節。每關需完成觀察勾選 + 現場拍照（或圖片上傳），完成 5 關可獲得聲景觀察員徽章。
+          </p>
+          <div class="metrics" style="margin-top: 14px">
+            <div class="metric"><small>已完成關卡</small><strong id="echoDoneCount">0 / 5</strong></div>
+            <div class="metric"><small>當前關卡</small><strong id="echoCurrent">1</strong></div>
+            <div class="metric"><small>徽章狀態</small><strong id="echoBadgeState">未解鎖</strong></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="container grid grid-2" style="margin-top: 24px">
+        <section class="panel">
+          <h2>今日聲景任務</h2>
+          <div id="echoTaskList" class="task-list" style="margin-top: 12px"></div>
+        </section>
+        <section class="panel">
+          <h2>上傳觀察照片</h2>
+          <p class="muted" style="margin-top: 8px">建議拍攝你最能代表該聲景的畫面，例如樹梢、步道或水岸。</p>
+          <div class="field" style="margin-top: 12px">
+            <label for="echoPhotoInput">現地照片</label>
+            <input id="echoPhotoInput" type="file" accept="image/*" capture="environment" />
+          </div>
+          <button id="echoCompleteBtn" class="btn btn-primary" style="margin-top: 14px">完成當前關卡</button>
+          <button id="echoResetBtn" class="btn btn-ghost" style="margin-top: 8px">重新開始</button>
+          <p id="echoMessage" style="margin-top: 10px">請先完成觀察勾選並上傳照片。</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 森林任務遊戲 | <a href="/badges.html">查看徽章</a></p>
+      </div>
+    </footer>
+    <div id="modalMount"></div>
+    <div class="toast" id="globalToast" aria-live="polite"></div>
+    <script type="module" src="/assets/js/pages/game-forest-echo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>羅東運動公園 GPS 打卡任務 | 森林任務遊戲</title>
+    <meta
+      name="description"
+      content="在羅東運動公園完成 10 個 GPS 任務點，打卡與拍照蒐集進度，解鎖羅東探險家徽章。"
+    />
+    <meta property="og:title" content="羅東運動公園 GPS 打卡任務" />
+    <meta
+      property="og:description"
+      content="手機定位到點打卡、拍照任務、進度追蹤與成就徽章。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://game.joyforest.tw/games/luodong-gps.html" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark"></span>
+          <span>森林任務遊戲</span>
+        </a>
+        <nav class="site-nav">
+          <a href="/">首頁</a>
+          <a class="active" href="/games/luodong-gps.html">核心任務</a>
+          <a href="/badges.html">成就徽章</a>
+          <a href="/how-to-play.html">玩法說明</a>
+          <a href="/privacy.html">隱私權限</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container grid grid-2">
+        <section class="panel">
+          <span class="eyebrow">核心遊戲一</span>
+          <h1 style="margin-top: 8px">羅東運動公園 GPS 打卡任務</h1>
+          <p style="margin-top: 12px">
+            抵達任務點附近可自動判定「可打卡」，完成打卡後可上傳照片，10 點完成即可獲得「羅東探險家」徽章。
+          </p>
+          <div class="metrics" style="margin-top: 16px">
+            <div class="metric">
+              <small>已完成</small>
+              <strong id="completedCount">0 / 10</strong>
+            </div>
+            <div class="metric">
+              <small>可打卡點</small>
+              <strong id="readyCount">0</strong>
+            </div>
+            <div class="metric">
+              <small>定位狀態</small>
+              <strong id="locState">等待中</strong>
+            </div>
+          </div>
+          <div style="margin-top: 14px">
+            <div class="progress-wrap">
+              <div class="progress-bar" id="progressBar"></div>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="requestLocationBtn">啟用定位</button>
+            <button class="btn btn-secondary" id="refreshLocationBtn">重新偵測位置</button>
+            <button class="btn btn-ghost" id="resetProgressBtn">清除遊戲進度</button>
+          </div>
+          <div class="field" style="margin-top: 10px">
+            <label for="radiusSelect">可打卡範圍設定</label>
+            <select id="radiusSelect"></select>
+          </div>
+          <p id="locationMessage" style="margin-top: 10px">尚未啟用定位。</p>
+        </section>
+
+        <section class="panel">
+          <h2>任務探索概覽</h2>
+          <div class="map-shell" style="margin-top: 12px">
+            <p>你的位置：<span id="currentCoords">未取得</span></p>
+            <p class="muted" style="margin-top: 8px">任務點距離會依定位即時更新。</p>
+            <div id="nearbySummary" style="margin-top: 10px"></div>
+          </div>
+          <div class="banner" style="margin-top: 14px">
+            <strong>拍照任務說明：</strong>
+            到點後可直接用相機拍攝，或上傳相簿圖片完成該點拍照任務。
+          </div>
+        </section>
+      </div>
+
+      <div class="container" style="margin-top: 24px">
+        <section class="panel">
+          <h2>任務列表</h2>
+          <div class="task-list" id="checkpointList" style="margin-top: 12px"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 森林任務遊戲 | <a href="/privacy.html">隱私與權限</a> | <a href="/badges.html">查看徽章</a></p>
+      </div>
+    </footer>
+    <div id="modalMount"></div>
+    <div class="toast" id="globalToast" aria-live="polite"></div>
+    <script type="module" src="/assets/js/pages/game-luodong.js"></script>
+  </body>
+</html>

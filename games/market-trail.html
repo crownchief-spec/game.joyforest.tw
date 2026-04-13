@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在地合作尋寶：QR 任務集章 | 森林任務遊戲</title>
+    <meta
+      name="description"
+      content="走訪合作據點，掃描 QR 或輸入提示碼，解鎖故事卡與任務章，完成四站拿到城市尋寶家徽章。"
+    />
+    <meta property="og:title" content="在地合作尋寶：QR 任務集章" />
+    <meta property="og:description" content="線上解鎖任務，線下走訪據點。" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark"></span>
+          <span>森林任務遊戲</span>
+        </a>
+        <nav class="site-nav">
+          <a href="/">首頁</a>
+          <a href="/games/luodong-gps.html">核心任務</a>
+          <a href="/badges.html">成就徽章</a>
+          <a href="/how-to-play.html">玩法說明</a>
+          <a href="/privacy.html">隱私權限</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <section class="hero">
+          <span class="eyebrow">遊戲三</span>
+          <h1 style="margin-top: 8px">在地合作尋寶：QR 任務集章</h1>
+          <p style="margin-top: 10px">
+            至合作據點取得提示碼（可替代 QR 掃描），輸入後解鎖故事卡。完成 4 站即可獲得城市尋寶家徽章。
+          </p>
+          <div class="metrics" style="margin-top: 14px">
+            <div class="metric"><small>已收集章印</small><strong id="trailDoneCount">0 / 4</strong></div>
+            <div class="metric"><small>當前站點</small><strong id="trailCurrent">-</strong></div>
+            <div class="metric"><small>徽章狀態</small><strong id="trailBadgeState">未解鎖</strong></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="container grid grid-2" style="margin-top: 24px">
+        <section class="panel">
+          <h2>站點任務</h2>
+          <div id="trailTaskList" class="task-list" style="margin-top: 12px"></div>
+        </section>
+        <section class="panel">
+          <h2>輸入現場提示碼</h2>
+          <p class="muted" style="margin-top: 8px">測試版先以手動輸入碼完成驗證（未來可替換成 QR 掃描）。</p>
+          <div class="field" style="margin-top: 12px">
+            <label for="trailCodeInput">提示碼</label>
+            <input id="trailCodeInput" type="text" placeholder="例如：FOREST-01" />
+          </div>
+          <button id="trailVerifyBtn" class="btn btn-primary" style="margin-top: 14px">驗證並集章</button>
+          <button id="trailResetBtn" class="btn btn-ghost" style="margin-top: 8px">重新開始</button>
+          <p id="trailMessage" style="margin-top: 10px">請到現場據點查看提示碼後輸入。</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 森林任務遊戲 | <a href="/badges.html">查看徽章</a></p>
+      </div>
+    </footer>
+    <div id="modalMount"></div>
+    <div class="toast" id="globalToast" aria-live="polite"></div>
+    <script type="module" src="/assets/js/pages/game-market-trail.js"></script>
+  </body>
+</html>

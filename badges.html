@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>成就與徽章 | 森林任務遊戲</title>
+    <meta
+      name="description"
+      content="查看森林任務遊戲的徽章成就、完成日期與任務狀態，後續可擴充多活動與多合作任務。"
+    />
+    <meta property="og:title" content="森林任務遊戲成就與徽章" />
+    <meta property="og:description" content="任務完成即可解鎖專屬徽章。" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark"></span>
+          <span>森林任務遊戲</span>
+        </a>
+        <nav class="site-nav">
+          <a href="/">首頁</a>
+          <a href="/games/luodong-gps.html">核心任務</a>
+          <a class="active" href="/badges.html">成就徽章</a>
+          <a href="/how-to-play.html">玩法說明</a>
+          <a href="/privacy.html">隱私權限</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">成就中心</span>
+          <h1>我的徽章與完成紀錄</h1>
+          <p>每個活動完成後會自動發放徽章，並記錄解鎖日期。</p>
+        </div>
+        <div id="badgeList" class="badge-grid"></div>
+        <div id="noBadgeState" class="empty-state hidden" style="margin-top: 14px">
+          尚未解鎖任何徽章，先從 <a href="/games/luodong-gps.html"><strong>核心任務</strong></a> 開始吧。
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 森林任務遊戲</p>
+      </div>
+    </footer>
+    <div id="modalMount"></div>
+    <div class="toast" id="globalToast" aria-live="polite"></div>
+    <script type="module" src="/assets/js/pages/badges.js"></script>
+  </body>
+</html>
